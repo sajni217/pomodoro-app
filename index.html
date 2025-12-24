@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pomodoro Timer</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700;800;900&family=Lora:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <main>
+            <!-- Pomodoro Timer Section -->
+            <section class="pomodoro-section">
+                <header class="card-header">
+                    <h1>🍅 Pomodoro Timer</h1>
+                </header>
+                
+                <div id="intention-display" class="intention-display hidden">
+                    <p class="intention-label">My intention:</p>
+                    <p id="intention-text" class="intention-text"></p>
+                </div>
+                
+                <div id="intention-input-container" class="intention-input-container">
+                    <input 
+                        type="text" 
+                        id="intention-input" 
+                        placeholder="What do you want to accomplish in this session?"
+                        class="intention-input"
+                    >
+                </div>
+                
+                <div class="timer-display">
+                    <div class="timer-text">
+                        <span id="timer-minutes">25</span>:<span id="timer-seconds">00</span>
+                    </div>
+                    <div class="timer-separator"></div>
+                </div>
+                
+                <div class="timer-controls">
+                    <button id="start-btn" class="btn btn-control">Start</button>
+                    <button id="pause-btn" class="btn btn-control" disabled>Pause</button>
+                    <button id="reset-btn" class="btn btn-control">Reset</button>
+                </div>
+
+                <div class="timer-mode">
+                    <button id="work-mode" class="mode-btn active">Work (25 min)</button>
+                    <button id="short-break-mode" class="mode-btn">Short Break (5 min)</button>
+                    <button id="long-break-mode" class="mode-btn">Long Break (15 min)</button>
+                </div>
+
+                <div class="timer-status">
+                    <p id="status-text">Ready to focus!</p>
+                </div>
+            </section>
+        </main>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
